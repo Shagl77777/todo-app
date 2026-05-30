@@ -1,0 +1,166 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+.todo-intro {
+  padding: 20px;
+  align-items: baseline;
+  background-color: aqua;
+}
+
+.todo-input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    
+}
+input{
+    width: 70%;
+    height: 35px;
+    padding: 5px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-shadow:  0px 3px 20px rgba(0, 0, 0, 0.2);
+    outline: none;
+}
+
+input:focus{
+    border-color:  #d7e0e8;
+    box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+}
+
+.addBtn{
+    border-radius: 7px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+.addBtn:hover{
+    background-color: rgb(81, 81, 202);
+    color: rgb(232, 236, 239);
+    transform: translateY(1px);
+}
+.addBtn:active{
+    transform: scale(0.95);
+}
+.todo-btn {
+    display: flex;
+    background:  #e5e7ee;
+    width: 90%;
+    gap: 4px;
+    margin: 24px;
+    padding: 7px;
+    border-radius: 14px;
+}
+.todo-btn button{
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:  rgba(253, 253, 253, 0.7);
+    color: #0b0b0b;
+    transition: 0.2s;
+    
+}
+
+.todo-btn button:active{
+    transform: scale(0.95);
+}
+
+.todo-btn button:active{
+    background: white;
+    box-shadow:  0 2px 10px rgba(0,0,0,0.08);
+    color: #6c5ce7;
+}
+
+.todo-btn button:hover{
+    background: rgba(91, 103, 203, 0.7);
+    color: #f8f6f6;
+}
+
+.list-left{
+display: flex;
+align-items: center;
+padding-left: 24px;
+gap: 24px;
+
+}
+.circke-btn{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgb(243, 241, 241);
+    border: 0px solid ;
+}
+
+.circke-btn.done{
+ background: #c0eaf1;
+ color: wheat;
+}
+
+.todo-item{
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    margin: 4px;
+    border: 0px solid blue;
+    border-radius: 12px;
+    box-shadow: 0px 3px 20px rgba(0, 0, 0, 0.2);
+}
+
+.text-box{
+    display: flex;
+    flex-direction: column;
+    
+}
+.text-box h3{
+    margin: 0;
+
+}
+.text-box p{
+    margin: 0;
+    font-size: 12px;
+    color: steelblue;
+}
+
+.delete-btn{
+    margin: 10px;
+    padding: 12px;
+    border-radius: 7px;
+    border: 0px solid ;
+}
+
+.todo-footer{
+    position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  padding: 20px;
+  
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+}
+
+.todo-footer p{
+    color: red;
+    display: flex;
+    align-items: center;
+}
+
+.check{
+    color: black;
+}
+
+
+
